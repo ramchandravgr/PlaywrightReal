@@ -18,3 +18,4 @@ user-session.json
 
 # OS junk
 .DS_Store
+playwright.config.ts
